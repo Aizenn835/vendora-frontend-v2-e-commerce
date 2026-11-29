@@ -145,3 +145,20 @@
     font-weight:600;
     cursor:pointer;
 }
+/* No application css */
+.application-message{
+    text-align:center;
+    padding:36px 22px !important;
+    color:#6b6565;
+}
+.no-application-image{
+    height: 150px;
+    width: 150px;
+    display:none;
+}
+.no-application-text{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    padding-left:20px;
+}

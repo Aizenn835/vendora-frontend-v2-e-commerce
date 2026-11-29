@@ -45,7 +45,7 @@ export default function SideBar(){
          return (() => {
             ignore = true;
          });
-    });
+    } , []);
 
 
     return(

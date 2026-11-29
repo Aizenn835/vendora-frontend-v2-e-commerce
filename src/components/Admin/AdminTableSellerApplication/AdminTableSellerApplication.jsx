@@ -9,6 +9,26 @@ const formatDate = (value) => {
     return new Date(value).toLocaleDateString("en-PH" , { year: "numeric" , month: "short" , day: "numeric"});
 }
 
+const ROW_ACTIONS = {
+    PENDING: [
+        { key: "view", label: "View", tone: "main" },
+        { key: "approve", label: "Approve", tone: "approve" },
+        { key: "reject", label: "Reject", tone: "warn" },
+    ],
+    APPROVED: [
+        { key: "view", label: "View", tone: "plain" },
+        { key: "suspend", label: "Suspend", tone: "warn" },
+    ],
+    SUSPENDED: [
+        { key: "view", label: "View", tone: "main" },
+        { key: "reinstate", label: "Reinstate", tone: "approve" },
+    ],
+    BANNED: [
+        { key: "view", label: "View", tone: "main" },
+        { key: "unbab", label: "Unban", tone: "warn" },
+    ],
+};
+
 const PAGE_SIZE = 8;
 
 export default function AdminTableSellerApplication({onOpen , reloadKey}){
@@ -71,16 +91,23 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
             });
     }, [filter , reloadKey]);
 
-    const handleFilter = (value) => {
-        setFilter(value);
-        setPage(0);
-    }
-
     const rows = data?.content ?? [];
     const totalPage = data?.totalPages ?? 0;
     const totalElements = data?.totalElements ?? 0;
     const from = rows.length ? page * PAGE_SIZE + 1 : 0;
     const to = rows.length ? from + rows.length - 1 : 0;
+
+    const handleEmptyTable = () => {
+        if(rows.length() === 0){
+            return <span>Hello World</span>
+        }
+    }
+
+    const handleFilter = (value) => {
+        setFilter(value);
+        setPage(0);
+    }
+
     
     return(
         <section>
@@ -109,8 +136,13 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
                         </tr>
                     </thead>
                     <tbody>
-                        {!isLoading && rows.map((app) => (
 
+                        {!isLoading && rows.length === 0 &&
+                            <tr>
+                                <td colSpan={5} className='application-message'><p className='no-application-text'>No application found.</p></td>
+                            </tr>
+                        }
+                        {!isLoading && rows.map((app) => (
                             <tr key={app.id}>
                                 <td>
                                     <div className="shop-cell">
@@ -125,10 +157,14 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
                                 <td>{formatDate(app.createdAt)}</td>
                                 <td><SellerBadge badge={app.sellerStatus}/></td>
                                 <td>
+                                    
                                     <div className="actions-admin-table-container">
-                                        <button className="app-btn app-btn-main">View</button>
-                                        <button className="app-btn app-btn-approve" onClick={() => onOpen(app.id)}>Approve</button>
-                                        <button className="app-btn app-btn-warn">Reject</button>
+                                        {(ROW_ACTIONS[app.sellerStatus] ?? []).map((action) => (
+                                            <button className={`app-btn app-btn-${action.tone}`} 
+                                                    onClick={action.key === "approve" ? () => onOpen(app.id) : ""}>  {/* // onclick here is not permanent and needs an improvement */}
+                                                    {action.label}
+                                            </button>
+                                        ))}
                                     </div>
                                 </td>
                             </tr>
