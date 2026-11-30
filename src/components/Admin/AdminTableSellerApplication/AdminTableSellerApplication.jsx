@@ -97,12 +97,6 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
     const from = rows.length ? page * PAGE_SIZE + 1 : 0;
     const to = rows.length ? from + rows.length - 1 : 0;
 
-    const handleEmptyTable = () => {
-        if(rows.length() === 0){
-            return <span>Hello World</span>
-        }
-    }
-
     const handleFilter = (value) => {
         setFilter(value);
         setPage(0);
@@ -115,12 +109,15 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
                 <nav className="seller-status-filter-admin-container">
                     <ul className="seller-status-admin-inner-container">
                         {sellerStatus.map((seller) => (
-                            <li 
-                            key={seller.status} 
-                            className={`seller-status-container ${filter === seller.status ? "active-status-admin" : ""}`} 
-                            onClick={() => handleFilter(seller.status)}>
-                                <p className='seller-status-text'>{seller.status.charAt(0) + seller.status.slice(1).toLowerCase()}</p>
-                                <span className='seller-status-count'>{seller.count}</span>
+                            <li key={seller.status}>
+                                <button
+                                    type="button"
+                                    className={`seller-status-container ${filter === seller.status ? "active-status-admin" : ""}`}
+                                    aria-pressed={filter === seller.status}
+                                    onClick={() => handleFilter(seller.status)}>
+                                    <span className='seller-status-text'>{seller.status.charAt(0) + seller.status.slice(1).toLowerCase()}</span>
+                                    <span className='seller-status-count'>{seller.count}</span>
+                                </button>
                             </li>
                         ))}
                     </ul>
@@ -149,7 +146,7 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
                                         <span className="shop-initials">{formatInitial(app.shopName)}</span>
                                         <div>
                                             <div className="shop-name">{app.shopName}</div>
-                                            <div className="shop-email">{app.shopEmail}</div>
+                                            <div className="shop-email">{app.email}</div>
                                         </div>
                                     </div>
                                 </td>
@@ -160,8 +157,8 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
                                     
                                     <div className="actions-admin-table-container">
                                         {(ROW_ACTIONS[app.sellerStatus] ?? []).map((action) => (
-                                            <button className={`app-btn app-btn-${action.tone}`} 
-                                                    onClick={action.key === "approve" ? () => onOpen(app.id) : ""}>  {/* // onclick here is not permanent and needs an improvement */}
+                                            <button key={action.key} className={`app-btn app-btn-${action.tone}`} 
+                                                    onClick={() => onOpen(app.id , action.key)}> 
                                                     {action.label}
                                             </button>
                                         ))}

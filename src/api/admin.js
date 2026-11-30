@@ -16,6 +16,10 @@ export const approveApplication = ({id} = {}) => {
     return axiosClient.patch(`/api/admin/seller/${id}/approve`);
 }
 
+export const rejectApplication = ({id} = {}) => {
+    return axiosClient.patch(`/api/admin/seller/${id}/reject`);
+}
+
 export const adminInfo = () => {
     return axiosClient.get("/api/admin/info")
 }

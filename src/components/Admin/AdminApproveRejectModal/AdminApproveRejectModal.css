@@ -28,7 +28,10 @@
     position: relative;
     top:20%;
 }
-.inner-modal-admin-approval-container{margin:12px;}
+.inner-modal-admin-approval-container{
+    width: 100%;
+    margin:12px;
+}
 .modal-admin-approval-header{
     display:flex;
     flex-direction: column;
@@ -47,11 +50,10 @@
     justify-content: center;
     gap:5px;
 }
-.modal-admin-approval-inner-container svg{
-    color:var(--color-primary);
+.icon-svg{
+    flex-shrink: 0;
 }
 .admin-seller-business-name{
-    color:var(--color-primary);
     font-size:0.95rem;
 }
 .approval-admin-confirmation-message{
@@ -111,6 +113,10 @@
     padding:7px 9px;
     outline:none;
     cursor: pointer;
+    font-weight: 600;
+    font-size:0.75rem;
+
+    border-radius: 5px;
 }
 .admin-cancel-btn{
     background-color: #fff;
@@ -119,11 +125,23 @@
     font-size:0.75rem;
     border-radius: 5px;
 }
-.admin-approve-btn{
+ /* extra design config */
+.approve-text{color:var(--color-primary);}
+.reject-text{color:var(--color-reject);}
+.reject-bg{
+    background-color: #cc7353;
+    color:#ffffff;
+}
+.approve-btn{
     background-color: var(--color-primary);
     border:1px solid var(--color-primary);
     font-weight: 600;
     font-size:0.75rem;
     color:#fff;
     border-radius: 5px;
+}
+.reject-btn{
+    background-color: var(--color-reject);
+    border:1px solid var(--color-reject);
+    color:#fff;
 }

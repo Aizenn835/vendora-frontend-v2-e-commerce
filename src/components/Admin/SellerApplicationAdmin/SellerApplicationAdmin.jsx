@@ -1,38 +1,45 @@
-import AdminContentHeader from '../AdminContentHeader/AdminContentHeader';
-import AdminApprovalModal from '../AdminApprovalModal/AdminApprovalModal.jsx'
-import AdminTableSellerApplication from '../AdminTableSellerApplication/AdminTableSellerApplication.jsx';
+import AdminContentHeader from '../AdminContentHeader/AdminContentHeader'
+import AdminApproveRejectModal from '../AdminApproveRejectModal/AdminApproveRejectModal.jsx'
+import AdminTableSellerApplication from '../AdminTableSellerApplication/AdminTableSellerApplication.jsx'
 import './SellerApplicationAdmin.css'
-import { useState } from 'react';
-import { Toaster } from 'react-hot-toast';
+import { useState } from 'react'
+import { Toaster } from 'react-hot-toast'
 
 
 export default function SellerApplicationAdmin(){
-    const [isApprovalModalOpen , setIsApprovalModalOpen] = useState(false);
+    const [isModalOpen , setIsModalOpen] = useState(false);
     const [applicationId , setApplicationId] = useState(null);
     const [reloadKey , setReloadKey] = useState(0);
+    const [action , setAction] = useState(null);
 
-    const handleApprovalModal = (id) => {
-        setIsApprovalModalOpen(true);
-        setApplicationId(id);
+  
+    const handleApproveBtn = () => {
+        setIsModalOpen(false);
+        setReloadKey((prev) => prev + 1);
+        setAction(null);
     }
 
-    const handleApproveBtn = () => {
-        setIsApprovalModalOpen(false);
-        setReloadKey((prev) => prev + 1);
+    const handleAction = (id , key) => {
+        setAction(key);
+        setIsModalOpen(true);
+        setApplicationId(id);
     }
 
     return(
         <div className="seller-application-admin-container">
             <Toaster />
             <AdminContentHeader />
-            <AdminApprovalModal isOpen={isApprovalModalOpen} 
+            <AdminApproveRejectModal 
+                                isOpen={isModalOpen} 
                                 id={applicationId}
-                                onClose={() => {setIsApprovalModalOpen(false)}}
+                                onClose={() => {setIsModalOpen(false)}}
                                 onSuccess={handleApproveBtn}
+                                action={action}
             />
             <section className="seller-application-hero">
-                <AdminTableSellerApplication onOpen={handleApprovalModal} 
-                                             reloadKey={reloadKey}
+                <AdminTableSellerApplication 
+                                            onOpen={handleAction} 
+                                            reloadKey={reloadKey}
                 />
             </section>
         </div> 

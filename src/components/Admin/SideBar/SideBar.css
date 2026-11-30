@@ -3,15 +3,19 @@
     height:100vh;
     max-width: 230px;
     background-color: var(--color-primary);
-    padding:10px 12px 12px 5px;
+    padding:0 12px 12px 5px;
+    box-sizing: border-box;
     display:flex;
     flex-direction: column;
-    gap:35px;
+    gap:16px;
 }
 .admin-sidebar-logo-container{
     display:flex;
     align-items: center;
     gap:12px;
+    height: var(--admin-topbar-height, 72px);
+    flex-shrink: 0;
+    border-bottom: 1px solid rgb(63, 62, 62);
 }
 .logo-vendora-sidebar-admin{
     width: 40px;
@@ -32,56 +36,100 @@
     font-weight: 500;
 }
 
-/* side bar navigation */
-.application-container{
+.admin-nav{
+    flex:1;
+    min-height:0;
+    overflow-y:auto;
     display:flex;
     flex-direction: column;
-    justify-content: space-between;
+    gap:22px;
     padding-left:7px;
-    height:100%;
+}
+.admin-nav-section{
+    display:flex;
+    flex-direction: column;
+    gap:6px;
+}
+.admin-nav-label{
+    margin:0;
+    padding:0 12px;
+    color:var(--color-supporting-text);
+    font-size:0.6875rem;
+    font-weight: 500;
+    letter-spacing:0.08em;
+    text-transform: uppercase;
 }
 .nav-list-admin{
     list-style: none;
+    margin:0;
+    padding:0;
     display:flex;
     flex-direction: column;
-    justify-content: center;
-    gap:30px;
+    gap:4px;
 }
-.nav-text-admin{
-    border-radius: 12px;
-    user-select: none;
-}
-
-.nav-text-admin a{
-    text-decoration: none;
+.admin-nav-link{
     display:flex;
     align-items: center;
-    gap:7px;
+    gap:10px;
     padding:10px 12px;
+    border-radius: 12px;
+    color:var(--color-supporting-text);
+    font-size:0.85rem;
+    text-decoration: none;
+    user-select: none;
+    transition: color 0.2s ease , background-color 0.2s ease;
+}
+.admin-nav-link:hover{
+    background-color: rgba(255, 255, 255, 0.06);
+    color:#ffffff;
+}
+.admin-nav-link:focus-visible{
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 2px;
 }
 .svg-admin-sidebar{
     color:var(--color-secondary);
+    flex-shrink: 0;
 }
-.nav-text-admin{
-    color:var(--color-supporting-text);
-    font-size:0.85rem;
+.admin-nav-text{
+    flex:1;
 }
-.active-admin-tab{
+.active-admin-tab,
+.active-admin-tab:hover{
     background-color: #38573d;
-    border-radius: 12px;
-}
-.active-admin-tab .nav-text-admin{
     color:#ffffff;
-    font-size:500;
+    font-weight:500;
+}
+.admin-nav-badge{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-width:20px;
+    height:20px;
+    padding:0 6px;
+    border-radius: 10px;
+    background-color: var(--color-secondary);
+    color:#ffffff;
+    font-size:0.6875rem;
+    font-weight: 500;
+    line-height:1;
 }
 
-/* profile content */
+.admin-sidebar-footer{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:8px;
+    flex-shrink: 0;
+    padding:12px 0 0 7px;
+    border-top: 1px solid rgb(63, 62, 62);
+}
 .pfp-admin-container{
     display:flex;
     align-items: center;
-    overflow: hidden;
     gap:9px;
-
+    min-width:0;
 }
 .online-pfp-admin-container{
     position: relative;
@@ -90,36 +138,63 @@
     flex-shrink: 0;
 }
 .pfp-image-admin {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
-  image-rendering: -webkit-optimize-contrast;
-  display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    image-rendering: -webkit-optimize-contrast;
+    display: block;
 }
-
 .online-indicator-admin {
-  position: absolute;
-  width: 9px;
-  height: 9px;
-  background-color: #22c55e;
-  border: 2px solid #ffffff; 
-  border-radius: 50%;
-  bottom: 0;
-  right: 0; 
-  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    background-color: #22c55e;
+    border: 2px solid var(--color-primary);
+    border-radius: 50%;
+    bottom: 0;
+    right: 0;
 }
-
 .pfp-user-info-container{
     display:flex;
     flex-direction: column;
+    min-width:0;
 }
 .user-name-admin{
+    margin:0;
     color:var(--color-secondary);
     font-weight: 490;
     font-size:0.9285rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 .user-email-admin{
-    font-size:0.82rem;
     color:var(--color-supporting-text);
+    font-size:0.82rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.admin-logout-button{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width:34px;
+    height:34px;
+    border:none;
+    border-radius: 10px;
+    background-color: transparent;
+    color:var(--color-supporting-text);
+    cursor: pointer;
+    transition: color 0.2s ease , background-color 0.2s ease;
+}
+.admin-logout-button:hover{
+    background-color: rgba(255, 255, 255, 0.08);
+    color:#ffffff;
+}
+.admin-logout-button:focus-visible{
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 2px;
 }

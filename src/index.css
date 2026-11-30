@@ -1,5 +1,5 @@
 :root {
-  --color-primary: #1d291f;
+   --color-primary: #1d291f;
   --color-secondary: rgb(187, 88, 52);
   --color-supporting-text:rgb(133, 128, 128);
   --color-primary-hover: #1f661d;
@@ -14,6 +14,8 @@
   --color-warning: #b26a00;
   --color-border: rgb(224, 218, 218);
   --color-product-grid:#F1EBE2;
+  --color-reject: #bb5834;
+  
 }
 *, *::before, *::after {
    margin:0;

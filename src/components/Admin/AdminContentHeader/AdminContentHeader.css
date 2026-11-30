@@ -2,29 +2,33 @@
     display:flex;
     justify-content: space-between;
     align-items: center;
+    box-sizing: border-box;
+    min-height: var(--admin-topbar-height, 72px);
+    padding:12px 24px;
     background-color: var(--color-secondary);
-    padding:10px 12px;
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 }
 
 .left-admin-text{
+    margin:0;
     color:#f7f0f0;
     font-size:1.25rem;
+    line-height:1.2;
 }
 .supporting-text-admin-header{
-    color: #d1cece;
-    font-size:0.75rem;
+    margin:4px 0 0;
+    color: rgba(255, 255, 255, 0.88);
+    font-size:0.8125rem;
     font-weight: 500;
 }
+
 .right-content-header-admin-container {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 9px;
-    margin-right: 20px;
-    width: 100%;
-    max-width: 370px;
+    gap: 18px;
 }
+
 .add-seller-application-admin-container,
 .inbox-admin-container,
 .settings-admin-container {
@@ -34,41 +38,46 @@
     cursor: pointer;
     color:#fff;
 }
+
 .inbox-admin-container{
     position: relative;
     flex-shrink: 0;
 }
 .inbox-admin-count{
-    font-size:0.50rem;
-    font-weight: 500;
     position: absolute;
-    width: 9px;
-    height: 9px;
-    top:0;
-    right: 0;
-    background-color: red; 
-    border-radius: 12px;
+    top:-8px;
+    right:-10px;
     display:flex;
     align-items: center;
     justify-content: center;
-    padding:6px;
     box-sizing: border-box;
+    min-width:18px;
+    height:18px;
+    padding:0 5px;
+    border:2px solid var(--color-secondary);
+    border-radius: 9px;
+    background-color: var(--color-primary);
+    color:#f7f0f0;
+    font-size:0.6875rem;
+    font-weight: 500;
+    line-height:1;
 }
-.inbox-admin-container {
-    position: relative;
-}
+
 .svg-icon-admin {
     display: block;
     color: #fff;
     flex-shrink: 0;
 }
+
 .search-admin-container{
     display:flex;
-    background-color: #fff;
+    align-items:center;
+    flex: 0 1 260px;
+    min-width:0;
     padding:7px 9px;
     gap:5px;
     border-radius: 12px;
-    width: 100%;
+    background-color: #fff;
 }
 .search-glass{
     color:gray;
