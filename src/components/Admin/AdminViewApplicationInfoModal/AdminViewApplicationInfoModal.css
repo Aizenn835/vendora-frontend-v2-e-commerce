@@ -1,0 +1,133 @@
+.modal-view-app-info-container{
+    background: rgba(26, 25, 25, 0.5);
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    padding: 20px;
+    transition: opacity 0.2s ease;
+    opacity: 1;
+    pointer-events: auto;
+    overflow-y: auto;
+}
+.inner-modal-view-app-info-container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    margin: 100px auto;
+    background-color: rgb(247, 245, 245);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    top:20%;
+
+}
+.modal-view-admin-header-container{
+    display:flex;
+    align-items: center;
+    gap:10px;
+    width: 100%;
+    border-bottom: 1px solid rgb(235, 229, 229);
+    padding:15px;
+}
+.view-business-name-container{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:3px;
+    width: 100%;
+}
+.view-business-initial-modal-container{
+    width:40px;
+    height:40px;
+    border-radius:10px;
+    background:#a1a883;
+    color:#1d291f;
+    font-weight:800;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+}
+.view-business-name-exit-container-view-modal{
+    width: 100%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.view-business-name-text{
+    color:var(--color-primary);
+}
+.view-modal-exit{
+    color:var(--color-supporting-text);
+    cursor: pointer;
+    font-weight: 500;
+}
+.seller-badge-view-container{
+    display:flex;
+    align-items: center;
+    gap:7px;
+}
+.view-date-applied-text{
+    font-size:0.75rem;
+    font-weight: 500;
+    color:var(--color-supporting-text);
+}
+
+/* section */
+.view-modal-admin-container{
+    margin:15px 17px;
+}
+.contact-info-text-container{
+    font-size:0.70rem;
+    font-weight: 700;
+    letter-spacing: 0.50px;
+    margin-bottom: 10px;
+    color:var(--color-primary);
+}
+.view-info-contact-admin-text{
+    color:var(--color-supporting-text);
+    font-size:0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.view-info-contact-admin-value{
+    color:var(--color-primary);
+    font-weight: 550;
+    font-size:0.85rem;
+}
+.grid-view-contact-info-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    row-gap: 16px;
+}
+.about-info-text-container{
+    font-size:0.70rem;
+    font-weight: 700;
+    letter-spacing: 0.50px;
+    margin: 20px 0 10px 0;
+    color:var(--color-primary);
+}
+.grid-view-about-info-container{
+    display:flex;
+    flex-direction: column;
+    gap:12px;
+}
+.view-info-about-admin-text{
+    color:var(--color-supporting-text);
+    font-size:0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+ /* #edf3ed  */
+.view-info-about-admin-value{
+    color:var(--color-primary);
+    font-weight: 550;
+    font-size:0.85rem;
+    background-color: #f1e4be;
+}

@@ -39,6 +39,7 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
     const [page , setPage] = useState(0);
     const [filterCount , setFilterCount] = useState({});
 
+    // this will be use later on when i setup the loading and error design
     const [isLoading , setIsLoading] = useState(false);
     const [error , setError] = useState(""); 
 
@@ -102,7 +103,7 @@ export default function AdminTableSellerApplication({onOpen , reloadKey}){
         setPage(0);
     }
 
-    
+
     return(
         <section>
             <div className="admin-table-seller-container">

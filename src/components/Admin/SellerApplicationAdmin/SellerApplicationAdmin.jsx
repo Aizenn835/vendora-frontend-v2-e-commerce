@@ -1,10 +1,10 @@
 import AdminContentHeader from '../AdminContentHeader/AdminContentHeader'
 import AdminApproveRejectModal from '../AdminApproveRejectModal/AdminApproveRejectModal.jsx'
 import AdminTableSellerApplication from '../AdminTableSellerApplication/AdminTableSellerApplication.jsx'
-import './SellerApplicationAdmin.css'
-import { useState } from 'react'
+import AdminViewApplicationInfoModal from '../AdminViewApplicationInfoModal/AdminViewApplicationInfoModal.jsx'
+import { act, useState } from 'react'
 import { Toaster } from 'react-hot-toast'
-
+import './SellerApplicationAdmin.css'
 
 export default function SellerApplicationAdmin(){
     const [isModalOpen , setIsModalOpen] = useState(false);
@@ -12,7 +12,6 @@ export default function SellerApplicationAdmin(){
     const [reloadKey , setReloadKey] = useState(0);
     const [action , setAction] = useState(null);
 
-  
     const handleApproveBtn = () => {
         setIsModalOpen(false);
         setReloadKey((prev) => prev + 1);
@@ -36,6 +35,7 @@ export default function SellerApplicationAdmin(){
                                 onSuccess={handleApproveBtn}
                                 action={action}
             />
+            <AdminViewApplicationInfoModal action={action}/>
             <section className="seller-application-hero">
                 <AdminTableSellerApplication 
                                             onOpen={handleAction} 

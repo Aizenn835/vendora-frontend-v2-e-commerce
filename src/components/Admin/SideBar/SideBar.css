@@ -28,7 +28,7 @@
     justify-content: center;
 }
 .logo-text{
-    color:var(--color-secondary);
+    color:var(--color-pre-secondary);
 }
 .admin-text{
     font-size:0.75rem;

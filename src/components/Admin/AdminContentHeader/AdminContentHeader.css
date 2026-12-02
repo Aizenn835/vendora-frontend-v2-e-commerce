@@ -5,20 +5,21 @@
     box-sizing: border-box;
     min-height: var(--admin-topbar-height, 72px);
     padding:12px 24px;
-    background-color: var(--color-secondary);
+    background-color: var(--color-primary);
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border-bottom: 1px solid rgb(63, 62, 62);
 }
 
 .left-admin-text{
     margin:0;
-    color:#f7f0f0;
+    color:var(--color-pre-secondary);
     font-size:1.25rem;
     line-height:1.2;
 }
 .supporting-text-admin-header{
     margin:4px 0 0;
     color: rgba(255, 255, 255, 0.88);
-    font-size:0.8125rem;
+    font-size:0.79rem;
     font-weight: 500;
 }
 
@@ -36,7 +37,7 @@
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    color:#fff;
+    color:var(--color-pre-secondary);
 }
 
 .inbox-admin-container{
@@ -56,8 +57,8 @@
     padding:0 5px;
     border:2px solid var(--color-secondary);
     border-radius: 9px;
-    background-color: var(--color-primary);
-    color:#f7f0f0;
+    background-color: var(--color-pre-secondary);
+    color:var(--color-primary);
     font-size:0.6875rem;
     font-weight: 500;
     line-height:1;
