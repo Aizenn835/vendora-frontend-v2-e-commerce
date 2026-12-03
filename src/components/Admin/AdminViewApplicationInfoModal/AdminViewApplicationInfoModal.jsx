@@ -1,6 +1,11 @@
 import SellerBadge from '../../shared/SellerBadge/SellerBadge';
 import './AdminViewApplicationInfoModal.css'
 
+const buttons = [
+    {key:'CLOSE' , value:'Close'} , 
+    {key:'REJECT' , value:'Reject'} ,
+    {key:'APPROVE' , value:'Approve'}
+];
 
 export default function AdminViewApplicationInfoModal({action}){
 
@@ -12,8 +17,9 @@ export default function AdminViewApplicationInfoModal({action}){
 
     const aboutYourShop = [
         { name: 'CATEGORY' , value: 'Electronics'},
-        { name: 'DESCRIPTION' , value: 'Gadgets, accessories, and computer peripherals at fair prices.'}
+        { name: 'DESCRIPTION' , value: "Discover reliable tech built for work, home, and life on the go. From wireless audio and portable chargers to smart home essentials and desk upgrades, every item in our Electronics collection is tested for durability, everyday ease of use, and long-term value. Whether you are setting up a productive workspace or replacing a daily staple, you will find straightforward gear without the clutter."}
     ];
+
 
     return(
         <div className="modal-view-app-info-container">
@@ -43,13 +49,23 @@ export default function AdminViewApplicationInfoModal({action}){
                     </div>
                     <p className="about-info-text-container">ABOUT THE SHOP</p>
                     <div className="grid-view-about-info-container">
-                        <div className="grid-view-inner-container">
-                            <p className='view-info-about-admin-text'>CATEGORY</p>
-                            <p className='view-info-about-admin-value'>ELECTRONICS</p>
-                        </div>  
+                        {aboutYourShop.map((key) =>
+                            <div className="grid-view-inner-container">
+                                <p className={`view-info-about-admin-text`}>{key.name}</p>
+                                <p className={`view-info-about-admin-value ${key.name === 'CATEGORY' ? 
+                                                                             'category-bg' : 
+                                                                             'description-bg'}`}>
+                                {key.value}</p>
+                            </div>   
+                        )}
                     </div>
                 </section>
-            </div>
+                <footer className="view-modal-admin-btns-container">
+                    {buttons.map((data) => 
+                        <button className={`view-modal-btn view-btn-${data.key.toLowerCase()}`} key={data.key}>{data.value}</button>)
+                    }
+                </footer>
+            </div>  
         </div>
     );
 }

@@ -23,7 +23,7 @@
     border-radius: 10px;
     overflow: hidden;
     position: relative;
-    top:20%;
+    top:10%;
 
 }
 .modal-view-admin-header-container{
@@ -118,16 +118,67 @@
     flex-direction: column;
     gap:12px;
 }
+
+ /* need changes */
 .view-info-about-admin-text{
     color:var(--color-supporting-text);
     font-size:0.75rem;
     font-weight: 600;
     letter-spacing: 0.5px;
 }
- /* #edf3ed  */
 .view-info-about-admin-value{
     color:var(--color-primary);
     font-weight: 550;
     font-size:0.85rem;
-    background-color: #f1e4be;
+}
+.category-bg{
+    background-color:#ccf0cc;
+    color:var(--color-primary);
+    display:inline-flex;
+    align-items:center;
+    width:fit-content;
+    max-width:100%;
+    padding:4px 10px;
+    font-weight:600;
+    font-size:0.75rem;
+    border-radius:5px;
+    white-space:nowrap;
+}
+.description-bg{
+    background-color: #f1e4ed;
+    color:var(--color-primary);
+    font-weight: 400;
+    padding:10px 12px;
+    border-radius: 5px;
+}
+
+/* footer view modal */
+.view-modal-admin-btns-container{
+    display:flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding:10px 12px;
+    gap:8px;
+    border-top: 1px solid rgb(235, 229, 229);
+}
+.view-modal-btn{
+    padding:8px 10px;
+    background-color: transparent;
+    border:none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size:0.85rem;
+    font-weight: 600;
+}
+.view-btn-close{
+    border: 1px solid var(--color-primary);
+    color:var(--color-primary);
+}
+.view-btn-reject{
+    border:1px solid #bb5834;
+    color:#9c4526;
+}
+.view-btn-approve{
+    background-color: var(--color-primary);
+    color:#fff;
 }
