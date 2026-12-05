@@ -8,6 +8,7 @@ import './SellerApplicationAdmin.css'
 
 export default function SellerApplicationAdmin(){
     const [isModalOpen , setIsModalOpen] = useState(false);
+    const [isViewModalOpen , setViewModalOpen] = useState(false); 
     const [applicationId , setApplicationId] = useState(null);
     const [reloadKey , setReloadKey] = useState(0);
     const [action , setAction] = useState(null);
@@ -18,12 +19,21 @@ export default function SellerApplicationAdmin(){
         setAction(null);
     }
 
-    const handleAction = (id , key) => {
-        setAction(key);
-        setIsModalOpen(true);
-        setApplicationId(id);
+    const handleViewBtn = () => {
+        setViewModalOpen(false);
+        setReloadKey((prev) => prev + 1);
+        setAction(null)
     }
 
+    const handleAction = (id , key) => {
+        setAction(key);
+
+        if(key === "view"){ setViewModalOpen(true); }
+        else { setIsModalOpen(true); }
+
+        setApplicationId(id);
+    }
+ 
     return(
         <div className="seller-application-admin-container">
             <Toaster />
@@ -35,7 +45,11 @@ export default function SellerApplicationAdmin(){
                                 onSuccess={handleApproveBtn}
                                 action={action}
             />
-            <AdminViewApplicationInfoModal action={action}/>
+            <AdminViewApplicationInfoModal 
+                                        isAdminViewOpen={isViewModalOpen}
+                                        onClose={() => {setViewModalOpen(false)}}
+                                        id={applicationId}
+            />
             <section className="seller-application-hero">
                 <AdminTableSellerApplication 
                                             onOpen={handleAction} 

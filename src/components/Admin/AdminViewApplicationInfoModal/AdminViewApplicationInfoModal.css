@@ -8,9 +8,13 @@
     z-index: 1000;
     padding: 20px;
     transition: opacity 0.2s ease;
+    opacity: 0;
+    pointer-events: none;
+    overflow-y: auto;
+}
+.open-modal-view{
     opacity: 1;
     pointer-events: auto;
-    overflow-y: auto;
 }
 .inner-modal-view-app-info-container{
     display: flex;
