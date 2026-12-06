@@ -19,10 +19,10 @@ export default function SellerApplicationAdmin(){
         setAction(null);
     }
 
-    const handleViewBtn = () => {
+    const handleViewSwitching = (action) => {
         setViewModalOpen(false);
-        setReloadKey((prev) => prev + 1);
-        setAction(null)
+        setAction(action);
+        setIsModalOpen(true);
     }
 
     const handleAction = (id , key) => {
@@ -49,6 +49,7 @@ export default function SellerApplicationAdmin(){
                                         isAdminViewOpen={isViewModalOpen}
                                         onClose={() => {setViewModalOpen(false)}}
                                         id={applicationId}
+                                        onclick={handleViewSwitching}
             />
             <section className="seller-application-hero">
                 <AdminTableSellerApplication 

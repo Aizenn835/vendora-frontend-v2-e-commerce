@@ -1,7 +1,8 @@
 import SellerBadge from '../../shared/SellerBadge/SellerBadge'
 import { formatInitial , enumChecker } from '../../../utils/helper'
+import ViewModalButtons from '../ViewModalButtons/ViewModalButtons'
 import { viewSellerById } from '../../../api/admin'
-import { useState , useEffect , Fragment } from 'react'
+import { useState , useEffect } from 'react'
 import './AdminViewApplicationInfoModal.css'
 
 const buttons = [
@@ -25,7 +26,7 @@ const formatDate = (value) => {
     return new Date(value).toLocaleDateString("en-PH" , { year: "numeric" , month: "short" , day: "numeric"});
 }
 
-export default function AdminViewApplicationInfoModal({ isAdminViewOpen , onClose , id }){
+export default function AdminViewApplicationInfoModal({ isAdminViewOpen , onClose , id , onclick}){
 
     const [businessInfo, setBusinessInfo] = useState({
         shopName: "",
@@ -38,12 +39,6 @@ export default function AdminViewApplicationInfoModal({ isAdminViewOpen , onClos
     // this will be use later on when i setup the loading and error design
     const [isLoading , setIsLoading] = useState(false);
     const [error , setError] = useState("");
-
-    const handleCloseBtn = () => {
-        if (buttons.some((data) => data.key.includes("CLOSE"))) {
-            onClose();
-        }
-    };
 
     useEffect(() => {
         if(!id) return;
@@ -130,13 +125,9 @@ export default function AdminViewApplicationInfoModal({ isAdminViewOpen , onClos
                     </div>
                 </section>
                 <footer className="view-modal-admin-btns-container">
-                    {buttons.map((data) => 
-                        <button className={`view-modal-btn view-btn-${data.key.toLowerCase()}`} 
-                                key={data.key}
-                                onClick={handleCloseBtn}>
-                            {data.value}
-                        </button>)
-                    }
+                    <ViewModalButtons text={'Close'} click={onClose} />
+                    <ViewModalButtons text={'Reject'} click={() => onclick("reject")}/>
+                    <ViewModalButtons text={'Approve'} click={() => onclick("approve")} />
                 </footer>
             </div>  
         </div>
