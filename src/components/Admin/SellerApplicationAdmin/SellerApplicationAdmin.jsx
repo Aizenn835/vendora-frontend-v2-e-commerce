@@ -26,6 +26,7 @@ export default function SellerApplicationAdmin(){
     }
 
     const handleAction = (id , key) => {
+        console.log(key);
         setAction(key);
 
         if(key === "view"){ setViewModalOpen(true); }
@@ -37,7 +38,6 @@ export default function SellerApplicationAdmin(){
     return(
         <div className="seller-application-admin-container">
             <Toaster />
-            <AdminContentHeader />
             <AdminApproveRejectModal 
                                 isOpen={isModalOpen} 
                                 id={applicationId}

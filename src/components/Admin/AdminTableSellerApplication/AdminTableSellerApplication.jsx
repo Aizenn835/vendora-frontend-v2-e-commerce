@@ -25,7 +25,7 @@ const ROW_ACTIONS = {
     ],
     BANNED: [
         { key: "view", label: "View", tone: "main" },
-        { key: "unbab", label: "Unban", tone: "warn" },
+        { key: "unban", label: "Unban", tone: "warn" },
     ],
 };
 

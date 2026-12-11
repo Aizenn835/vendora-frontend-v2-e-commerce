@@ -1,0 +1,57 @@
+.settings-modal-admin{
+    position: fixed;
+    top: 55px;       
+    right: 30px;     
+    width: calc(100% - 40px);
+    max-width: 230px;
+    background-color: #ffffff;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 4000;
+    border-radius: 12px;
+    opacity: 0;
+    transform: translateX(200%);
+    transition: opacity 0.3s ease , transform 0.2s ease;
+    pointer-events: none;
+}
+
+.settings-open-admin{
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+.settings-list-admin{
+    list-style: none;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.settings-container-admin{
+    border-bottom: 1px solid rgb(243, 239, 239);
+    padding:8px;
+    color:var(--color-primary);
+    font-size: 0.9285rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    display:flex;
+    align-items: center;
+    gap:5px;
+}
+
+.settings-container-admin:last-child{
+    border:none;
+}   
+.settings-container-admin:hover{
+    background-color: #f2f8f3;
+}
+.logout-btn-admin{
+    color:rgb(238, 18, 18);
+}
+@media (max-width: 768px){
+    .settings-modal-admin {
+        right:40px;
+    }
+}

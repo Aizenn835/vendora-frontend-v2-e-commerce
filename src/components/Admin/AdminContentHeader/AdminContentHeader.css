@@ -38,6 +38,7 @@
     justify-content: center;
     cursor: pointer;
     color:var(--color-pre-secondary);
+    user-select: none;
 }
 
 .inbox-admin-container{

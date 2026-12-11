@@ -1,7 +1,7 @@
 import './AdminContentHeader.css'
 import { IconSearch , IconSettings , IconInbox , IconBrandAppgallery} from '@tabler/icons-react';
 
-export default function AdminContentHeader({onAddClick}){
+export default function AdminContentHeader({onClickSettings}){
     return(
        <header className="admin-content-header-container">
          <div className="left-content-header-admin-container">
@@ -20,11 +20,10 @@ export default function AdminContentHeader({onAddClick}){
                 <IconInbox stroke={2} size={21} className='svg-icon-admin' title='Inbox'/>
                 <div className="inbox-admin-count">20</div>
             </div>
-            <div className="settings-admin-container">
+            <div className="settings-admin-container" onClick={onClickSettings}>
                 <IconSettings stroke={2} size={21} className='svg-icon-admin' title='Settings'/>
             </div>
          </div>
-         
        </header>
     );
 }
