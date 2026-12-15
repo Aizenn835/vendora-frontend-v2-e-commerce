@@ -1,8 +1,15 @@
+:root {
+    --admin-sidebar-bg: #1E2421;
+    --admin-sidebar-border: #333B36;
+    --admin-sidebar-active-bg: rgba(194, 81, 47, 0.18);
+    --admin-sidebar-username: #F8F6F1;
+}
+
 .admin-sidebar-container{
     width: 100%;
     height:100vh;
     max-width: 230px;
-    background-color: var(--color-primary);
+    background-color: var(--admin-sidebar-bg);
     padding:0 12px 12px 5px;
     box-sizing: border-box;
     display:flex;
@@ -13,9 +20,10 @@
     display:flex;
     align-items: center;
     gap:12px;
+    box-sizing: border-box;
     height: var(--admin-topbar-height, 72px);
     flex-shrink: 0;
-    border-bottom: 1px solid rgb(63, 62, 62);
+    border-bottom: 1px solid var(--admin-sidebar-border);
 }
 .logo-vendora-sidebar-admin{
     width: 40px;
@@ -84,11 +92,11 @@
     color:#ffffff;
 }
 .admin-nav-link:focus-visible{
-    outline: 2px solid var(--color-secondary);
+    outline: 2px solid var(--admin-accent);
     outline-offset: 2px;
 }
 .svg-admin-sidebar{
-    color:var(--color-secondary);
+    color:var(--admin-accent);
     flex-shrink: 0;
 }
 .admin-nav-text{
@@ -96,7 +104,7 @@
 }
 .active-admin-tab,
 .active-admin-tab:hover{
-    background-color: #38573d;
+    background-color: var(--admin-sidebar-active-bg);
     color:#ffffff;
     font-weight:500;
 }
@@ -109,7 +117,7 @@
     height:20px;
     padding:0 6px;
     border-radius: 10px;
-    background-color: var(--color-secondary);
+    background-color: var(--admin-accent);
     color:#ffffff;
     font-size:0.6875rem;
     font-weight: 500;
@@ -123,7 +131,7 @@
     gap:8px;
     flex-shrink: 0;
     padding:12px 0 0 7px;
-    border-top: 1px solid rgb(63, 62, 62);
+    border-top: 1px solid var(--admin-sidebar-border);
 }
 .pfp-admin-container{
     display:flex;
@@ -150,7 +158,7 @@
     width: 9px;
     height: 9px;
     background-color: #22c55e;
-    border: 2px solid var(--color-primary);
+    border: 2px solid var(--admin-sidebar-bg);
     border-radius: 50%;
     bottom: 0;
     right: 0;
@@ -162,7 +170,7 @@
 }
 .user-name-admin{
     margin:0;
-    color:var(--color-secondary);
+    color:var(--admin-sidebar-username);
     font-weight: 490;
     font-size:0.9285rem;
     white-space: nowrap;
@@ -195,6 +203,6 @@
     color:#ffffff;
 }
 .admin-logout-button:focus-visible{
-    outline: 2px solid var(--color-secondary);
+    outline: 2px solid var(--admin-accent);
     outline-offset: 2px;
 }

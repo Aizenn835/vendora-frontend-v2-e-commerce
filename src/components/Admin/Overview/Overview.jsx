@@ -4,6 +4,6 @@ import './Overview.css'
 
 export default function Overview(){
     return(
-        <AdminContentHeader />
+        <p>Hello World</p>
     )
 }
