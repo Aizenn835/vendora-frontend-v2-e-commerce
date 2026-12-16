@@ -1,7 +1,7 @@
 import { IconLayoutDashboard , IconFilePencil , IconReportAnalytics , IconHeartHandshake , IconSettings , IconLogout } from '@tabler/icons-react';
-import logo from '../../../assets/logo-vendora/logo-mark.svg'
-import { adminInfo } from '../../../api/admin';
-import profile from '../../../assets/admin-images/admin-pfp.jpeg'
+import logo from '../../../../assets/logo-vendora/logo-mark.svg'
+import { adminInfo } from '../../../../api/admin';
+import profile from '../../../../assets/admin-images/admin-pfp.jpeg'
 import { useEffect, useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import './SideBar.css'

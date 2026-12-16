@@ -5,13 +5,13 @@ import Seller from "./features/seller/pages/SellerPage"
 import OAuthCallback from "./components/Auth/OAuthCallBack"
 import Home from './pages/HomePage'
 import { RoleRoute } from './routes/RoleRoute.jsx'
-import Overview from './components/Admin/Overview/Overview.jsx'
-import SellerApplicationAdmin from './components/Admin/SellerApplicationAdmin/SellerApplicationAdmin.jsx'
-import Admin from "./pages/AdminPage.jsx"
-import Sales from "./components/Admin/Sales/Sales.jsx"
-import Commission from "./components/Admin/Commision/Commision.jsx"
+import Overview from './features/admin/components/Overview/Overview.jsx'
+import SellerApplicationAdmin from './features/admin/components/SellerApplicationAdmin/SellerApplicationAdmin.jsx'
+import Admin from "./features/admin/pages/AdminPage.jsx"
+import Sales from "./features/admin/components/Sales/Sales.jsx"
+import Commission from "./features/admin/components/Commision/Commision.jsx"
 import SellerManagementPage from "./features/seller/pages/SellerManagementPage.jsx"
-import SettingsAdmin from "./components/Admin/SettingsAdmin/SettingsAdmin.jsx"
+import SettingsAdmin from "./features/admin/components/SettingsAdmin/SettingsAdmin.jsx"
 import { Navigate } from "react-router-dom"
 
 
