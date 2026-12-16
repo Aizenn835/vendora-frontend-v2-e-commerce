@@ -10,6 +10,7 @@ import SellerApplicationAdmin from './components/Admin/SellerApplicationAdmin/Se
 import Admin from "./pages/AdminPage.jsx"
 import Sales from "./components/Admin/Sales/Sales.jsx"
 import Commission from "./components/Admin/Commision/Commision.jsx"
+import SellerManagementPage from "./pages/SellerManagementPage.jsx"
 import SettingsAdmin from "./components/Admin/SettingsAdmin/SettingsAdmin.jsx"
 import { Navigate } from "react-router-dom"
 
@@ -33,6 +34,9 @@ function App() {
               <Route path="settings" element={<SettingsAdmin />}></Route>
             </Route>
           </Route>  
+          <Route element={<RoleRoute allowed={"SELLER"}/>}>
+              <Route path="seller-management" element={<SellerManagementPage />}></Route>
+          </Route>
       </Routes>
     </BrowserRouter>
   );

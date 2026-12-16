@@ -1,8 +1,7 @@
-import AdminContentHeader from '../AdminContentHeader/AdminContentHeader'
 import AdminApproveRejectModal from '../AdminApproveRejectModal/AdminApproveRejectModal.jsx'
 import AdminTableSellerApplication from '../AdminTableSellerApplication/AdminTableSellerApplication.jsx'
 import AdminViewApplicationInfoModal from '../AdminViewApplicationInfoModal/AdminViewApplicationInfoModal.jsx'
-import { act, useState } from 'react'
+import { useState } from 'react'
 import { Toaster } from 'react-hot-toast'
 import './SellerApplicationAdmin.css'
 
@@ -37,7 +36,6 @@ export default function SellerApplicationAdmin(){
  
     return(
         <div className="seller-application-admin-container">
-            <Toaster />
             <AdminApproveRejectModal 
                                 isOpen={isModalOpen} 
                                 id={applicationId}
