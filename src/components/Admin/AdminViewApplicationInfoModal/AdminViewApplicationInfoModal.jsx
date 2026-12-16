@@ -1,4 +1,4 @@
-import SellerBadge from '../../shared/SellerBadge/SellerBadge'
+import SellerBadge from '../../SellerBadge/SellerBadge'
 import { formatInitial , enumChecker } from '../../../utils/helper'
 import ViewModalButtons from '../ViewModalButtons/ViewModalButtons'
 import { viewSellerById } from '../../../api/admin'

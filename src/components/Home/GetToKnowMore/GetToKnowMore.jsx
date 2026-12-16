@@ -1,4 +1,4 @@
-import ArrowLeft from '../../shared/ArrowLeft/ArrowLeft';
+import ArrowLeft from '../../ArrowLeft/ArrowLeft';
 import './GetToKnowMore.css'
 
 export default function GetToKnowMore(){

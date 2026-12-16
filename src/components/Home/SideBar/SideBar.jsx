@@ -11,7 +11,7 @@ export default function SideBar({isOpen , onClose}){
             if(e.key === "Escape") onClose();
         }
 
-        
+        document.addEventListener("keydown" , handleKey);
         document.body.style.overflow = "hidden";
 
         return () => {

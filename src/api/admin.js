@@ -23,3 +23,4 @@ export const rejectApplication = ({id} = {}) => {
 export const adminInfo = () => {
     return axiosClient.get("/api/admin/info")
 }
+

@@ -2,7 +2,7 @@ import FormHeader from '../FormHeader/FormHeader'
 import ReviewSellerForm from '../ReviewSellerForm/ReviewSellerForm'
 import { IconArrowRight } from '@tabler/icons-react'
 import { apply } from '../../../api/seller'
-import { sellerCategories } from '../../shared/SellerCategories'
+import { sellerCategories } from '../../../utils/SellerCategories'
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import './ReviewSellerInfo.css'
@@ -21,7 +21,6 @@ export default function ReviewSellerInfo({ onBack, data, onSuccess }) {
         if (isLoading) return;
 
         setIsLoading(true);
-        console.log(data.businessInfo);
 
         try {
             await apply({

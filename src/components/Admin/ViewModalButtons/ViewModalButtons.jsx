@@ -7,7 +7,7 @@ const buttons = [
 ];
 export default function ViewModalButtons({text , click}){
     return(
-        <button className={`view-modal-btn view-btn-${text.toLowerCase()}`} 
+        <button className={`view-modal-btn view-btn-${text.toLowerCase()}`}        
                 onClick={click}> 
             {text}
         </button>  

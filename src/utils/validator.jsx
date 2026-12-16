@@ -60,3 +60,4 @@ export function validateAboutYourShop(section, values) {
     } 
     return true; 
 }
+

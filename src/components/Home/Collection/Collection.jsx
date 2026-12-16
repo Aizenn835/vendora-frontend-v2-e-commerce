@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { replace, useNavigate } from 'react-router-dom';
 import { validateToken } from '../../../utils/validator.jsx';
-import ArrowLeft from '../../shared/ArrowLeft/ArrowLeft.jsx';
+import ArrowLeft from '../../ArrowLeft/ArrowLeft.jsx';
 import './Collection.css'
 
 export default function Collection(){

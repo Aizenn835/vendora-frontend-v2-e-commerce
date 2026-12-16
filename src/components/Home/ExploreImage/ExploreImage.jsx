@@ -1,4 +1,4 @@
-import ArrowLeft from '../../shared/ArrowLeft/ArrowLeft';
+import ArrowLeft from '../../ArrowLeft/ArrowLeft';
 import './ExploreImage.css'
 
 export default function ExploreImage({image , alt , text , supportingText}){
