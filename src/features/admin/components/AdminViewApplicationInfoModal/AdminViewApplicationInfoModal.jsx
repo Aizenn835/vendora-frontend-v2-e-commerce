@@ -1,5 +1,5 @@
 import SellerBadge from '../../../../components/SellerBadge/SellerBadge'
-import { formatInitial , enumChecker } from '../../../../utils/helper'
+import { formatInitial , enumChecker } from '../../../../utils/Helper'
 import ViewModalButtons from '../ViewModalButtons/ViewModalButtons'
 import { viewSellerById } from '../../../../api/admin'
 import { useState , useEffect } from 'react'

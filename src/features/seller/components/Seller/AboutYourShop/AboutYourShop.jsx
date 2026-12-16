@@ -4,7 +4,7 @@ import SellerFormInput from '../SellerFormInput/SellerFormInput'
 import { IconArrowRight } from '@tabler/icons-react'
 import { useState } from 'react'
 import { sellerCategories } from '../../../../../utils/SellerCategories'
-import { validateAboutYourShop } from '../../../../../utils/validator.jsx'
+import { validateAboutYourShop } from '../../../../../utils/Validator.jsx'
 
 const placeholders = [
     "What do you make, and what makes it special?",

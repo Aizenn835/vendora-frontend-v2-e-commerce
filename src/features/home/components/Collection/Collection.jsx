@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { replace, useNavigate } from 'react-router-dom';
-import { validateToken } from '../../../../utils/validator.jsx';
+import { validateToken } from '../../../../utils/Validator.jsx';
 import ArrowLeft from '../../../../components/ArrowLeft/ArrowLeft.jsx';
 import './Collection.css'
 

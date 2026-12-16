@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { viewSellerById , approveApplication , rejectApplication } from '../../../../api/admin';
 import { IconFileLike , IconFileDislike } from '@tabler/icons-react';
-import { formatInitial } from '../../../../utils/helper'
+import { formatInitial } from '../../../../utils/Helper'
 import './AdminApproveRejectModal.css'
 import toast from 'react-hot-toast';
 

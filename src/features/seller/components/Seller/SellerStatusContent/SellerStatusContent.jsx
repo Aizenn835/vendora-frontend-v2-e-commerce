@@ -1,7 +1,7 @@
 import './SellerStatus.css'
 import { IconCheck } from '@tabler/icons-react'
 import { confirmation } from '../../../../../api/seller.js'
-import { enumChecker } from '../../../../../utils/helper.jsx'
+import { enumChecker } from '../../../../../utils/Helper.jsx'
 import ProgressIndicator from '../ProgressIndicator/ProgressIndicator'
 import { useNavigate } from 'react-router-dom';
 import { useState , useEffect } from 'react';

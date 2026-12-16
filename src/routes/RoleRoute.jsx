@@ -1,5 +1,5 @@
 import { Navigate, Outlet, useLocation } from "react-router-dom";
-import Decoder from "../utils/decoder";
+import Decoder from "../utils/Decoder";
 
 export const RoleRoute = ({ allowed }) => {
     const location = useLocation();

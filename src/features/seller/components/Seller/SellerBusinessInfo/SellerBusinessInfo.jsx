@@ -3,7 +3,7 @@ import './SellerForms.css'
 import SellerFormInput from '../SellerFormInput/SellerFormInput'
 import FormHeader from '../FormHeader/FormHeader'
 import { IconArrowRight } from '@tabler/icons-react'
-import { validateBusinessInfo } from '../../../../../utils/validator.jsx'
+import { validateBusinessInfo } from '../../../../../utils/Validator.jsx'
 import { useState } from 'react'
 
 export default function SellerBusinessInfo({ data, onNext, onSave }) {

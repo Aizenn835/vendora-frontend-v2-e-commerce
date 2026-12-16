@@ -1,5 +1,5 @@
 import { IconSearch , IconShoppingBag , IconMenu2 , IconUser } from '@tabler/icons-react';
-import {validateToken} from '../../../../utils/validator.jsx'
+import {validateToken} from '../../../../utils/Validator.jsx'
 import { useNavigate} from 'react-router-dom'
 import { useState } from 'react'
 import './HomeHeader.css'

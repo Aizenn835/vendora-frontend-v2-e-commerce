@@ -1,6 +1,6 @@
 import { IconEye , IconEyeOff , IconCircleDashedCheck , IconCircleX , IconCircleCheck} from '@tabler/icons-react'
 import LoadingAnimation from '../../../../components/LoadingAnimation/LoadingAnimation'
-import { validateEmail , validateName } from '../../../../utils/validator.jsx'
+import { validateEmail , validateName } from '../../../../utils/Validator.jsx'
 import { useNavigate } from 'react-router-dom'
 import { useState } from 'react'
 import { signUp } from '../../../../api/auth'

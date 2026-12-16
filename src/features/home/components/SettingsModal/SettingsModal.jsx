@@ -1,5 +1,5 @@
 import { IconUserCog , IconShieldCheck , IconProgressHelp , IconSwitchHorizontal , IconLogout} from '@tabler/icons-react';
-import { validateToken } from '../../../../utils/validator';
+import { validateToken } from '../../../../utils/Validator';
 import './SettingsModal.css'
 import { useNavigate } from 'react-router-dom';
 

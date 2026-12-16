@@ -1,5 +1,5 @@
 import { tableData , filterCounter} from '../../../../api/admin'
-import { enumChecker , formatInitial } from '../../../../utils/helper'
+import { enumChecker , formatInitial } from '../../../../utils/Helper'
 import SellerBadge from '../../../../components/SellerBadge/SellerBadge'
 import {useState , useEffect } from 'react'
 import './AdminTableSellerApplication.css'
