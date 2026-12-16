@@ -1,8 +1,8 @@
 import { Routes , Route , BrowserRouter } from "react-router-dom"
-import Authentication from './pages/Authentication'
+import Authentication from './features/auth/pages/Authentication'
 import SellerApprovePage from "./features/seller/pages/SellerApprovePage"
 import Seller from "./features/seller/pages/SellerPage"
-import OAuthCallback from "./components/Auth/OAuthCallBack"
+import OAuthCallback from "./features/auth/components/OAuthCallBack"
 import Home from './pages/HomePage'
 import { RoleRoute } from './routes/RoleRoute.jsx'
 import Overview from './features/admin/components/Overview/Overview.jsx'

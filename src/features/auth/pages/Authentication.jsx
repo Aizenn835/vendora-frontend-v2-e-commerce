@@ -1,4 +1,4 @@
-import Login from '../components/Auth/Login.jsx'
+import Login from '../components/Login.jsx'
 import { Toaster } from "react-hot-toast";
 
 export default function Authentication(){

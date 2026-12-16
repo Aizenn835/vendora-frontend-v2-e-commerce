@@ -1,4 +1,4 @@
-import Google from '../../../assets/login/Google.png'
+import Google from '../../../../assets/login/Google.png'
 import { FaFacebookF } from "react-icons/fa6";
 import './OAuth.css'
 

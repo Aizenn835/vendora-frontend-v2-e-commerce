@@ -1,10 +1,10 @@
 import { IconEye , IconEyeOff , IconCircleDashedCheck , IconCircleX , IconCircleCheck} from '@tabler/icons-react'
-import LoadingAnimation from '../../LoadingAnimation/LoadingAnimation'
-import { validateEmail , validateName } from '../../../utils/validator.jsx'
+import LoadingAnimation from '../../../../components/LoadingAnimation/LoadingAnimation'
+import { validateEmail , validateName } from '../../../../utils/validator.jsx'
 import { useNavigate } from 'react-router-dom'
 import { useState } from 'react'
-import { signUp } from '../../../api/auth'
-import '../../shared/FormLogin.css'
+import { signUp } from '../../../../api/auth'
+import './FormLogin.css'
 import toast from 'react-hot-toast'
 
 export default function FormSignUp({buttonText}){
