@@ -3,7 +3,7 @@ import Authentication from './features/auth/pages/Authentication'
 import SellerApprovePage from "./features/seller/pages/SellerApprovePage"
 import Seller from "./features/seller/pages/SellerPage"
 import OAuthCallback from "./features/auth/components/OAuthCallBack"
-import Home from './pages/HomePage'
+import Home from './features/home/pages/HomePage'
 import { RoleRoute } from './routes/RoleRoute.jsx'
 import Overview from './features/admin/components/Overview/Overview.jsx'
 import SellerApplicationAdmin from './features/admin/components/SellerApplicationAdmin/SellerApplicationAdmin.jsx'

@@ -1,4 +1,4 @@
-import ProductImage from '../../../assets/products/different-product.jpg'
+import ProductImage from '../../../../assets/products/different-product.jpg'
 import './MakersBlockImage.css'
 
 export default function MakersBlockImage(){

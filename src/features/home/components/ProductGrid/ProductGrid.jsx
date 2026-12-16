@@ -1,8 +1,8 @@
 import ProductGridImage from '../ProductGridImage/ProductGridImage'
-import Glossier from '../../../assets/products/glossier.webp'
-import Shoe from '../../../assets/products/shoe.webp'
-import Phone from '../../../assets/products/phone.jpg'
-import Watch from '../../../assets/products/watch.webp'
+import Glossier from '../../../../assets/products/glossier.webp'
+import Shoe from '../../../../assets/products/shoe.webp'
+import Phone from '../../../../assets/products/phone.jpg'
+import Watch from '../../../../assets/products/watch.webp'
 import './ProductGrid.css'
 
 export default function ProductGrid(){

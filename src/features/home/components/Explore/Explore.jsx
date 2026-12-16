@@ -1,6 +1,6 @@
-import Wear from '../../../assets/products/wear.webp'
-import Accessories from '../../../assets/products/accessories.webp'
-import HomeProduct from '../../../assets/products/home-product.webp'
+import Wear from '../../../../assets/products/wear.webp'
+import Accessories from '../../../../assets/products/accessories.webp'
+import HomeProduct from '../../../../assets/products/home-product.webp'
 import { IconArrowNarrowRight } from '@tabler/icons-react';
 import ExploreImage from '../ExploreImage/ExploreImage';
 import './Explore.css'

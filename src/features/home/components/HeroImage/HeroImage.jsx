@@ -1,4 +1,4 @@
-import CollectionImage from '../../../assets/home-image/hero-img.webp'
+import CollectionImage from '../../../../assets/home-image/hero-img.webp'
 import './HeroImage.css'
 
 export default function HeroImage(){
