@@ -1,7 +1,7 @@
 import { Routes , Route , BrowserRouter } from "react-router-dom"
 import Authentication from './pages/Authentication'
-import SellerApprovePage from "./pages/SellerApprovePage"
-import Seller from "./pages/SellerPage"
+import SellerApprovePage from "./features/seller/pages/SellerApprovePage"
+import Seller from "./features/seller/pages/SellerPage"
 import OAuthCallback from "./components/Auth/OAuthCallBack"
 import Home from './pages/HomePage'
 import { RoleRoute } from './routes/RoleRoute.jsx'
@@ -10,7 +10,7 @@ import SellerApplicationAdmin from './components/Admin/SellerApplicationAdmin/Se
 import Admin from "./pages/AdminPage.jsx"
 import Sales from "./components/Admin/Sales/Sales.jsx"
 import Commission from "./components/Admin/Commision/Commision.jsx"
-import SellerManagementPage from "./pages/SellerManagementPage.jsx"
+import SellerManagementPage from "./features/seller/pages/SellerManagementPage.jsx"
 import SettingsAdmin from "./components/Admin/SettingsAdmin/SettingsAdmin.jsx"
 import { Navigate } from "react-router-dom"
 

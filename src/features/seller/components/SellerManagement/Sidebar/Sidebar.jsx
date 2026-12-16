@@ -1,4 +1,4 @@
-import logo from '../../../assets/logo-vendora/logo-mark.svg'
+import logo from '../../../../../assets/logo-vendora/logo-mark.svg'
 import './Sidebar.css'
 
 export default function SideBar(){

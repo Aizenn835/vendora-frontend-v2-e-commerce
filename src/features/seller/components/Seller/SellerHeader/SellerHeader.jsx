@@ -1,4 +1,4 @@
-import {validateToken } from '../../../utils/validator.jsx'
+import {validateToken } from '../../../../../utils/validator.jsx'
 import { useNavigate } from 'react-router-dom'
 import { useState } from 'react'
 import { IconUser , IconSettings } from '@tabler/icons-react'
