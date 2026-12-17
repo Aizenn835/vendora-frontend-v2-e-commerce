@@ -78,7 +78,7 @@ export default function SideBar({ pendingCount = 0 , onLogout }){
             <nav className="admin-nav" aria-label="Admin navigation">
                 {navSections.map((section) => (
                     <div className="admin-nav-section" key={section.label}>
-                        <p className="admin-nav-label">{section.label}</p>
+                        <label className="admin-nav-label">{section.label}</label>
                         <ul className="nav-list-admin">
                             {section.items.map((item) => {
                                 const badgeCount = badges[item.path] || 0;

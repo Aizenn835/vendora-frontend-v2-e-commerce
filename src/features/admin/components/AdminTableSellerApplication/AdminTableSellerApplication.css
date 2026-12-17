@@ -1,29 +1,38 @@
 .seller-status-admin-inner-container{
     display:flex;
     align-items: center;
-    gap:8px;
-    margin:0;
-    padding:0;
+    gap:6px;
+    margin:12px;
+    padding:6px;
     list-style: none;
+    width:max-content;
+    max-width:100%;
+    overflow-x:auto;
+    border:1px solid rgb(196, 189, 189);
+    border-radius:30px;
+    background:transparent
 }
 .seller-status-container{
     display:flex;
     align-items:center;
     gap:8px;
-    padding:7px 14px;
+    min-height:36px;
+    padding:8px 12px;
     border:none;
-    border-radius: 30px;
+    border-radius: 20px;
     background-color: transparent;
-    color:#1E2421;
+    color:#1d291f;
     font-family: inherit;
     font-size:0.825rem;
-    font-weight: 500;
+    font-weight: 600;
     cursor: pointer;
     user-select:none;
     transition: color 0.2s ease , background-color 0.2s ease;
+    white-space:nowrap;
 }
 .seller-status-container:hover{
-    background-color: color-mix(in srgb, var(--color-secondary) 8%, transparent);
+    background-color:#f0efeb;
+    color:#202521;
 }
 .seller-status-container:focus-visible{
     outline: 2px solid var(--color-secondary);
@@ -36,48 +45,70 @@
     display:inline-flex;
     align-items:center;
     justify-content:center;
-    min-width:20px;
-    height:20px;
+    min-width:22px;
+    height:22px;
     padding:0 6px;
     box-sizing:border-box;
-    border-radius:10px;
-    background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
-    font-size:0.75rem;
+    border-radius:999px;
+    background-color:#e7e1dc;
+    color:#1d291f;
+    font-size:0.6875rem;
+    font-weight:700;
     line-height:1;
 }
 .active-status-admin,
 .active-status-admin:hover{
-    background-color: var(--color-secondary);
+    background-color:#1d291f;
     color:#fff;
+    box-shadow:none;
 }
 .active-status-admin .seller-status-count{
-    background-color: rgba(255, 255, 255, 0.2);
+    background-color:rgba(255, 255, 255, 0.18);
     color:#fff;
 }
 
 /* TABLE DESIGN */
 .admin-table-seller-container{
     overflow-x:auto;
-    margin-top:20px;
+    margin-top:16px;
+    border:none;
+    border-radius:12px;
+    background:#F1EBE2;
+    box-shadow:rgba(149,157,165,0.2) 0px 8px 24px;
 }
 .applications-table{
     width:100%;
     min-width:760px;
     border-collapse:collapse;
+    border-spacing:0;
 }
 .applications-table th{
-    padding:40px 30px 12px;
+    height:46px;
+    padding:12px 20px;
     text-align:left;
-    font-size:0.75rem;
-    letter-spacing:1px;
+    font-size:0.6875rem;
+    letter-spacing:0.08em;
     text-transform:uppercase;
-    color:#6b6565;
+    color:#8a8f89;
+    background:#F1EBE2;
+    border-bottom:1px solid rgb(224,218,218);
 }
 .applications-table td{
-    padding:14px 28px;
-    border-top:1px solid #efe9db;
+    height:72px;
+    padding:12px 20px;
+    border-bottom:1px solid rgb(224,218,218);
     font-size:0.825rem;
     vertical-align:middle;
+    color:#666959;
+}
+.applications-table tbody tr{
+    transition: background-color 0.18s ease;
+}
+.applications-table tbody tr:hover{
+    background:#faf8f4;
+}
+.applications-table tbody tr:last-child td{
+    border-bottom:none;
 }
 .applications-actions-head{
     text-align:right !important;
@@ -88,11 +119,13 @@
     gap:12px;
 }
 .shop-initials{
-    width:40px;
-    height:40px;
+    width:42px;
+    height:42px;
     border-radius:10px;
     background:#cfd3bd;
     color:#1d291f;
+    border:none;
+    font-size:0.8125rem;
     font-weight:800;
     display:flex;
     align-items:center;
@@ -101,37 +134,55 @@
 }
 .shop-name{
     font-weight:700;
+    color:#1d291f;
+    line-height:1.25;
 }
 
 .shop-email{
     font-size:0.82rem;
     color:#6b6565;
+    margin-top:3px;
 }
 .actions-admin-table-container{
     display:flex;
-    gap:10px;
+    justify-content:flex-end;
+    gap:7px;
     width: 100%;
 }
 .app-btn{
-    padding:7px 13px;
-    border-radius:8px;
-    border:1.5px solid var(--color-primary);
+    min-height:34px;
+    padding:7px 12px;
+    border-radius:30px;
+    border:1.5px solid #1d291f;
     background:transparent;
-    color:var(--color-primary);
+    color:#1d291f;
     font-family:inherit;
-    font-size:0.8rem;
+    font-size:0.775rem;
     font-weight:700;
     cursor:pointer;
-    width: 100%;
-    max-width: 200px;
+    min-width:72px;
+    transition:background-color 0.18s ease, color 0.18s ease;
+}
+.app-btn:hover{
+    background:#f0efeb;
 }
 .app-btn-approve{
     background:var(--color-primary);
-    color:#f7f4ed;
+    border-color:var(--color-primary);
+    color:#fff;
+}
+.app-btn-approve:hover{
+    background:#2a382d;
+    border-color:#2a382d;
 }
 .app-btn-warn{
     border-color:#bb5834;
     color:#9c4526;
+    background:transparent;
+}
+.app-btn-warn:hover{
+    border-color:#bb5834;
+    background:#f8f1ed;
 }
 /* .applications-pager button:disabled  */
 .app-btn:disabled{  
@@ -146,26 +197,31 @@
     justify-content:space-between;
     gap:12px;
     flex-wrap:wrap;
-    padding:14px 22px;
-    border-top:1px solid #efe9db;
-    font-size:0.82rem;
-    color:#6b6565;
+    margin-top:12px;
+    padding:10px 2px;
+    font-size:0.8125rem;
+    color:#7d817c;
 }
 .applications-pager{
     display:flex;
     align-items:center;
-    gap:12px;
+    gap:10px;
 }
 
 .applications-pager button{
-    padding:6px 12px;
-    border:1px solid #e6e0d2;
-    border-radius:8px;
-    background:#fff;
+    min-height:34px;
+    padding:7px 11px;
+    border:1px solid rgb(196, 189, 189);
+    border-radius:30px;
+    background:transparent;
     color:var(--color-primary);
     font-family:inherit;
     font-weight:600;
     cursor:pointer;
+}
+.applications-pager button:hover:not(:disabled){
+    border-color:#d4d1c9;
+    background:#faf8f4;
 }
 /* No application css */
 .application-message{

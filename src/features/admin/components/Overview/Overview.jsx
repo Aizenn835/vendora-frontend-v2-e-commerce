@@ -4,6 +4,6 @@ import './Overview.css'
 
 export default function Overview(){
     return(
-        <p>Hello World</p>
+        <p>Coming soon</p>
     )
 }

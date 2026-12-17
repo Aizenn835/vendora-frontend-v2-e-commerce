@@ -1,7 +1,10 @@
 .seller-application-admin-container{
     width: 100%;
     position: relative;
+    min-height: calc(100vh - var(--admin-topbar-height, 72px));
+    background: #faf8f5;
 }
 .seller-application-hero{
-    margin:25px;
+    margin: 24px;
+    max-width: 1440px;
 }

@@ -1,21 +1,41 @@
 .view-modal-btn{
-    padding:8px 10px;
-    background-color: transparent;
-    border:none;
+    min-height:38px;
+    padding:8px 14px;
+    border:1px solid transparent;
+    background-color:transparent;
     cursor: pointer;
-    border-radius: 10px;
-    font-size:0.85rem;
+    border-radius:7px;
+    font-family:inherit;
+    font-size:0.82rem;
     font-weight: 600;
+    transition:background-color 0.16s ease,border-color 0.16s ease,color 0.16s ease;
+}
+.view-modal-btn:focus-visible{
+    outline:2px solid var(--color-secondary);
+    outline-offset:2px;
 }
 .view-btn-close{
-    border: 1px solid var(--color-primary);
+    border-color:#dcd9d1;
+    background:#fff;
     color:var(--color-primary);
 }
+.view-btn-close:hover{
+    background:#f5f4f0;
+}
 .view-btn-reject{
-    border:1px solid #bb5834;
+    border-color:#bb5834;
+    background:#fff;
     color:#9c4526;
 }
+.view-btn-reject:hover{
+    background:#f8f1ed;
+}
 .view-btn-approve{
+    border-color:var(--color-primary);
     background-color: var(--color-primary);
     color:#fff;
+}
+.view-btn-approve:hover{
+    border-color:#2a382d;
+    background:#2a382d;
 }
