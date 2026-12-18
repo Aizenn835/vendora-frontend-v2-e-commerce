@@ -5,9 +5,10 @@
     --admin-sidebar-username: #1d291f;
 }
 .sidebar-seller-management-container{
-    width: 100%;
+    width: 230px;
     height: 100vh;
     max-width: 230px;
+    flex: 0 0 230px;
     background-color: var(--admin-sidebar-bg);
     padding: 0 12px 12px;
     box-sizing: border-box;
@@ -18,6 +19,15 @@
     z-index: 10;
     border-right: 1px solid var(--admin-sidebar-border);
     box-shadow: none;
+    overflow: hidden;
+    transition: width 0.3s ease-in-out, flex-basis 0.3s ease-in-out;
+}
+.sidebar-seller-management-container.is-collapsed{
+    width: 72px;
+    flex-basis: 72px;
+}
+.sidebar-seller-management-container > .sidebar-seller-mng{
+    margin-top: auto;
 }
 .sidebar-header-seller-management-container{
     display:flex;
@@ -40,9 +50,22 @@
     justify-content: space-between;
     width: 100%;
 }
+.close-sidebar-svg{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    padding:4px;
+    border:0;
+    border-radius:4px;
+    background:transparent;
+    cursor:pointer;
+}
+.close-sidebar-svg:hover{
+    background-color:#dbdad7;
+}
 .svg-icon-sidebar-right{
     color:rgb(158, 155, 155);
-    cursor: pointer;
     flex-shrink: 0;
 }
 .sidebar-seller-mng-text{
@@ -103,4 +126,39 @@
     background-color:#dbdad7;
     color:#242725;
     transform: none;
+}
+.sidebar-seller-management-container.is-collapsed .sidebar-header-seller-management-container{
+    height:auto;
+    flex-direction:column;
+    gap:12px;
+    padding:18px 0;
+}
+.sidebar-seller-management-container.is-collapsed .sidebar-seller-mng-logo-text-container{
+    width:auto;
+}
+.sidebar-seller-management-container.is-collapsed .header-inner-text-container,
+.sidebar-seller-management-container.is-collapsed .seller-mng-label,
+.sidebar-seller-management-container.is-collapsed .seller-mng-text,
+.sidebar-seller-management-container.is-collapsed .pfp-user-info-seller-mng-container{
+    display:none;
+}
+.sidebar-seller-management-container.is-collapsed .seller-mng-link{
+    justify-content:center;
+    padding-right:0;
+    padding-left:0;
+}
+.sidebar-seller-management-container.is-collapsed .sidebar-seller-mng{
+    justify-content:center;
+    padding-right:0;
+    padding-left:0;
+}
+@media (max-width: 600px){
+    .sidebar-seller-management-container{
+        width:210px;
+        flex-basis:210px;
+    }
+    .sidebar-seller-management-container.is-collapsed{
+        width:64px;
+        flex-basis:64px;
+    }
 }

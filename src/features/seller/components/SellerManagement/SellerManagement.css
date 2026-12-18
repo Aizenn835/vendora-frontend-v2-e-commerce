@@ -1,3 +1,8 @@
 .seller-management-container{
     display:flex;
+    min-height: 100vh;
+}
+.seller-management-container > :not(.sidebar-seller-management-container){
+    flex: 1;
+    min-width: 0;
 }

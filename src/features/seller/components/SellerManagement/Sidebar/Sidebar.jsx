@@ -3,6 +3,7 @@ import { IconLayoutSidebarRight , IconLayoutDashboard , IconPackage , IconShoppi
        IconUser , IconSettings} from '@tabler/icons-react';
 import logo from '../../../../../assets/logo-vendora/logo-mark.svg'
 import { NavLink } from 'react-router-dom';
+import SellerSideBarFooter from '../SellerSideBarFooter/SellerSideBarFooter';
 import './Sidebar.css'
 
 
@@ -30,9 +31,9 @@ const nav = [
     
 ]
 
-export default function SideBar(){
+export default function SideBar({ collapsed, onToggle }){
     return(
-        <div className="sidebar-seller-management-container">
+        <div className={`sidebar-seller-management-container${collapsed ? ' is-collapsed' : ''}`}>
             <header className="sidebar-header-seller-management-container">
                 <img src={logo} alt="Vendora logo" className='sidebar-seller-mng-img'/>
                 <div className="sidebar-seller-mng-logo-text-container">
@@ -40,12 +41,17 @@ export default function SideBar(){
                         <h3 className='sidebar-seller-mng-text'>VENDORA</h3>
                         <p className='sidebar-seller-mng-supporting-text'>Seller panel/Saas</p>
                     </div>
-                    <div className="close-sidebar-svg">
+                    <button
+                        type="button"
+                        className="close-sidebar-svg"
+                        onClick={onToggle}
+                        aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+                        aria-expanded={!collapsed}
+                    >
                         <IconLayoutSidebarRight stroke={2} size={19} className='svg-icon-sidebar-right'/>
-                    </div>
+                    </button>
                 </div>
             </header>
-
             <nav className="seller-mng-navigation">
                 {nav.map((section) => (
                     <div className="seller-mng-section" key={section.label}>
@@ -56,6 +62,8 @@ export default function SideBar(){
                                     <li key={item.path}>
                                         <NavLink 
                                             to={item.path}
+                                            title={collapsed ? item.text : undefined}
+                                            aria-label={collapsed ? item.text : undefined}
                                             className={(isActive) => isActive ? "seller-mng-link active-seller-tab" : "seller-mng-link"}>
                                             <item.logo stroke={2} size={19} className='svg-seller-mng-sidebar-icon'/>
                                             <span className="seller-mng-text">{item.text}</span>
@@ -67,6 +75,7 @@ export default function SideBar(){
                     </div>
                 ))}
             </nav>
+            <SellerSideBarFooter />
         </div>
     );
 }
