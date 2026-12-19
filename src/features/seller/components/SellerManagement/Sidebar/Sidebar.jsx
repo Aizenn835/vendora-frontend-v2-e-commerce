@@ -64,7 +64,7 @@ export default function SideBar({ collapsed, onToggle }){
                                             to={item.path}
                                             title={collapsed ? item.text : undefined}
                                             aria-label={collapsed ? item.text : undefined}
-                                            className={(isActive) => isActive ? "seller-mng-link active-seller-tab" : "seller-mng-link"}>
+                                            className={({isActive}) => isActive ? "seller-mng-link active-seller-tab" : "seller-mng-link"}>
                                             <item.logo stroke={2} size={19} className='svg-seller-mng-sidebar-icon'/>
                                             <span className="seller-mng-text">{item.text}</span>
                                         </NavLink>

@@ -1,0 +1,13 @@
+.seller-mng-header-container{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding:7px 9px;
+}
+.seller-mng-header-right-container{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:12px;
+}

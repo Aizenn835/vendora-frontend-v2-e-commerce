@@ -122,7 +122,8 @@
     user-select: none;
     transition: color 0.18s ease, background-color 0.18s ease;
 }
-.seller-mng-link:hover{
+.active-seller-tab,
+.active-seller-tab:hover{
     background-color:#dbdad7;
     color:#242725;
     transform: none;
