@@ -1,6 +1,6 @@
 import { IconLayoutSidebarRight , IconLayoutDashboard , IconPackage , IconShoppingCart , 
        IconUsers , IconMessageCircle , IconSpeakerphone , IconTag , IconPresentationAnalytics ,
-       IconUser , IconSettings} from '@tabler/icons-react';
+       IconUser , IconSettings, IconX} from '@tabler/icons-react';
 import logo from '../../../../../assets/logo-vendora/logo-mark.svg'
 import { NavLink } from 'react-router-dom';
 import SellerSideBarFooter from '../SellerSideBarFooter/SellerSideBarFooter';
@@ -28,12 +28,14 @@ const nav = [
             { logo: IconSettings , text: "Settings" , path: "/seller-management/settings"}
         ],
     }
-    
 ]
 
-export default function SideBar({ collapsed, onToggle }){
+export default function SideBar({ collapsed, onToggle, mobileOpen, onMobileClose }){
     return(
-        <div className={`sidebar-seller-management-container${collapsed ? ' is-collapsed' : ''}`}>
+        <div
+            id="seller-management-sidebar"
+            className={`sidebar-seller-management-container${collapsed ? ' is-collapsed' : ''}${mobileOpen ? ' is-mobile-open' : ''}`}
+        >
             <header className="sidebar-header-seller-management-container">
                 <img src={logo} alt="Vendora logo" className='sidebar-seller-mng-img'/>
                 <div className="sidebar-seller-mng-logo-text-container">
@@ -50,6 +52,14 @@ export default function SideBar({ collapsed, onToggle }){
                     >
                         <IconLayoutSidebarRight stroke={2} size={19} className='svg-icon-sidebar-right'/>
                     </button>
+                    <button
+                        type="button"
+                        className="seller-mobile-sidebar-close"
+                        onClick={onMobileClose}
+                        aria-label="Close seller navigation"
+                    >
+                        <IconX stroke={2} size={21} />
+                    </button>
                 </div>
             </header>
             <nav className="seller-mng-navigation">
@@ -64,6 +74,7 @@ export default function SideBar({ collapsed, onToggle }){
                                             to={item.path}
                                             title={collapsed ? item.text : undefined}
                                             aria-label={collapsed ? item.text : undefined}
+                                            onClick={onMobileClose}
                                             className={({isActive}) => isActive ? "seller-mng-link active-seller-tab" : "seller-mng-link"}>
                                             <item.logo stroke={2} size={19} className='svg-seller-mng-sidebar-icon'/>
                                             <span className="seller-mng-text">{item.text}</span>

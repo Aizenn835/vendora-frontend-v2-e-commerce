@@ -1,0 +1,108 @@
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border: 1.5px solid #e8e6e1;
+    border-radius: 12px;
+    padding: 16px 18px;
+    gap: 10px;
+    box-sizing: border-box;
+}
+
+.seller-stats-card-title-info-icon-container{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    column-gap: 8px;
+}
+
+.seller-stats-card-body {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.seller-stats-card-content {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    gap: 10px;
+}
+.stat-card .card-title-text {
+    margin: 0;
+    color: #2e2d2d;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.stat-card .svg-icon-seller-stats {
+    align-self: start;
+    justify-self: end;
+    color: #97988f;
+}
+
+.stat-card .card-count-text {
+    margin: 0;
+    color: var(--color-primary, #1d291f);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.stat-card .stat-meter-footer {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.stat-card .stats-svg-icon-seller-stats.is-positive {
+    color: var(--color-primary, #16a34a);
+}
+
+.stat-card .stats-svg-icon-seller-stats.is-negative {
+    color: var(--color-secondary, #bb5834);
+}
+
+.stat-card .stats-text-seller {
+    color: var(--color-supporting-text, #858080);
+    font-size: 0.85rem;
+}
+
+.seller-stats-card-chart-block {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.seller-stats-card-chart {
+    display: block;
+    width: 160px;
+    height: 70px;
+    flex: 0 0 160px;
+}
+
+.seller-stats-card-chart-track {
+    fill: #e5e7eb;
+}
+
+.seller-stats-card-chart.is-positive .seller-stats-card-chart-bar {
+    fill: #4ade9f;
+}
+
+.seller-stats-card-chart.is-negative .seller-stats-card-chart-bar {
+    fill: #f87171;
+}
+
+@media (max-width: 420px){
+    .seller-stats-card-body{
+        flex-wrap:wrap;
+        align-items:center;
+    }
+    .seller-stats-card-chart-block{
+        flex:1 1 100%;
+        justify-content:center;
+        align-items:center;
+    }
+}
