@@ -1,11 +1,10 @@
 .stat-card {
     display: flex;
     flex-direction: column;
-    background-color: #ffffff;
-    border: 1.5px solid #e8e6e1;
+    /* background-color: #ffffff; */
+    border: 1px solid #E5E7EB;
     border-radius: 12px;
     padding: 16px 18px;
-    gap: 10px;
     box-sizing: border-box;
 }
 
@@ -57,7 +56,7 @@
 }
 
 .stat-card .stats-svg-icon-seller-stats.is-positive {
-    color: var(--color-primary, #16a34a);
+    color: green;
 }
 
 .stat-card .stats-svg-icon-seller-stats.is-negative {

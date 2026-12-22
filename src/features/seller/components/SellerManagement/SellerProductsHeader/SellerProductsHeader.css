@@ -3,7 +3,7 @@
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    padding:15px 17px;
+    padding:10px 12px;
 }
 .seller-mng-header-left-container{
     display:flex;
@@ -17,7 +17,7 @@
 }
 .seller-mng-header-supporting-text{
     color:var(--color-supporting-text);
-    font-size:0.9285rem;
+    font-size:0.80rem;
 }
 
 .seller-mng-header-right-container{
@@ -82,10 +82,10 @@
     align-items: center;
     justify-content: center;
     gap:5px;
-    transition: transform 0.3s ease-in-out;
+    transition: transform 0.3s ease;
 }
 .seller-mng-add-products-btn-container:hover{
-    transform: scale(0.95);
+    transform: scale(0.97);
     background-color: rgb(204, 84, 40);
 }
 .svg-icon-mng-right-header-plus{

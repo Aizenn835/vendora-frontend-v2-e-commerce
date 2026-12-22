@@ -1,6 +1,7 @@
 import SellerProductsHeader from '../SellerProductsHeader/SellerProductsHeader'
 import { IconTrendingUp , IconTrendingDown} from '@tabler/icons-react';
 import SellerStatsCards from '../SellerStatsCards/SellerStatsCards'
+import SellerProductTable from '../SellerProductTableHeader/SellerProductTable';
 import './SellerProducts.css'
 
 
@@ -55,6 +56,7 @@ export default function SellerProducts(){
                                     />
                 ))}
             </div>
+            <SellerProductTable />
         </div>
     )
 }

@@ -1,6 +1,6 @@
 :root {
     --admin-sidebar-bg: #f8f7f4;
-    --admin-sidebar-border: #e8e6e1;
+    --admin-sidebar-border: #E5E7EB;;
     --admin-sidebar-active-bg: #efeee9;
     --admin-sidebar-username: #1d291f;
 }
@@ -17,7 +17,7 @@
     gap: 14px;
     position: relative;
     z-index: 10;
-    border-right: 2px solid var(--admin-sidebar-border);
+    border-right: 1px solid var(--admin-sidebar-border);
     box-shadow: none;
     overflow: hidden;
     transition: width 0.3s ease-in-out, flex-basis 0.3s ease-in-out;
@@ -36,7 +36,7 @@
     box-sizing: border-box;
     height: var(--admin-topbar-height, 80px);
     flex-shrink: 0;
-    border-bottom: 2px solid var(--admin-sidebar-border);
+    border-bottom: 1px solid var(--admin-sidebar-border);
     padding: 0 6px;
 }
 .sidebar-seller-mng-img{

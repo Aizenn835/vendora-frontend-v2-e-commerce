@@ -13,7 +13,7 @@ import Commission from "./features/admin/components/Commision/Commision.jsx"
 import SellerManagementPage from "./features/seller/pages/SellerManagementPage.jsx"
 import SettingsAdmin from "./features/admin/components/SettingsAdmin/SettingsAdmin.jsx"
 import SellerCustomers from "./features/seller/components/SellerManagement/SellerCustomersLayout/SellerCustomers.jsx"
-import SellerProductsLayout from "./features/seller/components/SellerManagement/SellerProductsLayout/SellerProducts.jsx"
+import SellerProductsLayout from "./features/seller/components/SellerManagement/SellerProducts/SellerProducts.jsx"
 import { Navigate } from "react-router-dom"
 
 
